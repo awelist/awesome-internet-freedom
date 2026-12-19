@@ -69,6 +69,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [NetBlocks Explorer](https://explorer.netblocks.org/) – Visualize and report internet disruptions worldwide.
 - [Censored Planet](https://censoredplanet.org/) – Ongoing study of global censorship.
+- [Nordic VPN Internet Blocking Timeline](https://nordic-devs.com/data/#blocking) – Source-linked timeline and downloadable measurements of internet blocking in Russia.
 - [OONI Probe](https://ooni.org/install/) – Open-source tool for measuring internet censorship.
 
 ## Legal & Policy Resources
