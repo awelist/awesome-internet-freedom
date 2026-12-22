@@ -77,6 +77,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Cyberlaw Clinic – Harvard](https://clinic.cyber.harvard.edu/) – Legal support for internet freedom projects.
 - [Global Network Initiative](https://globalnetworkinitiative.org/) – Protecting digital rights in the ICT industry.
 - [Ranking Digital Rights](https://rankingdigitalrights.org/) – Evaluates tech companies on human rights practices.
+- [Which US States Require Age Verification?](https://anonymflow.com/blog/age-verification-laws-by-state) – Explains why published state counts disagree (25 to 27): staggered effective dates, court pauses, and social media versus adult-site laws.
 
 ## Courses & Learning
 
