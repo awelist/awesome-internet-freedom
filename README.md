@@ -50,6 +50,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Lantern](https://getlantern.org/) – Peer-to-peer internet freedom tool to bypass firewalls.
 - [Snowflake](https://snowflake.torproject.org/) – Pluggable transport for Tor to defeat network filtering.
 - [Outline](https://getoutline.org/) – Open-source VPN software for journalists and newsrooms.
+- [AnyProxy](https://anyproxy.site/) – Free, ad-supported web proxy that opens a website in a browser tab, with no install.
 
 ## Privacy & Anonymity Tools
 
