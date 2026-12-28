@@ -1,41 +1,86 @@
-doc "Awesome Name" {
+doc "Awesome Internet Freedom" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
+  | [![DOI](https://zenodo.org/badge/1010371509.svg)](https://doi.org/10.5281/zenodo.19680466) <br />
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
+  |
   | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
   |
-  | > A curated list of resources for
+  | > A curated list of tools, platforms, organizations, and resources that support free, open, and secure access to the internet.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | Internet freedom encompasses digital rights, censorship resistance, secure communication, online anonymity, and efforts to ensure global, unrestricted access to the web.
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "General Resources" {
+    | - [Access Now](https://www.accessnow.org/) – Advocates for digital rights and provides support through the Digital Security Helpline.
+    | - [Freedom House – Freedom on the Net](https://freedomhouse.org/report/freedom-net) – Annual report assessing global internet freedom.
+    | - [EFF – Electronic Frontier Foundation](https://www.eff.org/) – Defends civil liberties in the digital world.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Organizations & Advocacy" {
+    | - [Internet Society](https://www.internetsociety.org/) – Supports open internet development and policy globally.
+    | - [Open Observatory of Network Interference (OONI)](https://ooni.org/) – Tracks internet censorship and network interference.
+    | - [ARTICLE 19](https://www.article19.org/) – Promotes freedom of expression and information online and offline.
+    | - [Digital Rights Watch](https://digitalrightswatch.org.au/) – Advocates for privacy, security, and online freedom.
+    | - [NetBlocks](https://netblocks.org/) – Real-time mapping and reporting of internet shutdowns and disruptions.
+  }
+
+  section "Tools for Circumventing Censorship" {
+    | - [Tor Browser](https://www.torproject.org/) – Anonymity browser to bypass censorship and protect privacy.
+    | - [Psiphon](https://psiphon.ca/) – Circumvention tool for unrestricted internet access.
+    | - [Lantern](https://getlantern.org/) – Peer-to-peer internet freedom tool to bypass firewalls.
+    | - [Snowflake](https://snowflake.torproject.org/) – Pluggable transport for Tor to defeat network filtering.
+    | - [Outline](https://getoutline.org/) – Open-source VPN software for journalists and newsrooms.
+  }
+
+  section "Privacy & Anonymity Tools" {
+    | - [Tails](https://tails.boum.org/) – Live operating system focused on privacy and anonymity.
+    | - [Proton VPN](https://protonvpn.com/) – Secure and privacy-focused VPN with free tier.
+    | - [Mullvad VPN](https://mullvad.net/) – VPN with no email requirement and anonymous payment options.
+    | - [PrivacyTools.io](https://www.privacytools.io/) – Recommendations for privacy-respecting tools and services.
+  }
+
+  section "Secure Communication" {
+    | - [Signal](https://signal.org/) – Encrypted messaging and voice calling app.
+    | - [Element (Matrix)](https://element.io/) – Secure, decentralized communication built on the Matrix protocol.
+    | - [Session](https://getsession.org/) – Private messenger that doesn’t require phone numbers.
+    | - [Keybase](https://keybase.io/) – Encrypted chat, file sharing, and GitHub identity verification.
+  }
+
+  section "Censorship Monitoring & Reporting" {
+    | - [NetBlocks Explorer](https://explorer.netblocks.org/) – Visualize and report internet disruptions worldwide.
+    | - [Censored Planet](https://censoredplanet.org/) – Ongoing study of global censorship.
+    | - [Nordic VPN Internet Blocking Timeline](https://nordic-devs.com/data/#blocking) – Source-linked timeline and downloadable measurements of internet blocking in Russia.
+    | - [OONI Probe](https://ooni.org/install/) – Open-source tool for measuring internet censorship.
+  }
+
+  section "Legal & Policy Resources" {
+    | - [Cyberlaw Clinic – Harvard](https://clinic.cyber.harvard.edu/) – Legal support for internet freedom projects.
+    | - [Global Network Initiative](https://globalnetworkinitiative.org/) – Protecting digital rights in the ICT industry.
+    | - [Ranking Digital Rights](https://rankingdigitalrights.org/) – Evaluates tech companies on human rights practices.
+  }
+
+  section "Courses & Learning" {
+    | - [Security in a Box](https://securityinabox.org/en/) – Digital security tools and tactics for activists.
+    | - [Surveillance Self-Defense (EFF)](https://ssd.eff.org/) – Guides to protect yourself from surveillance.
+    | - [Internet Freedom Festival Archives](https://internetfreedomfestival.org/) – Talks and workshops on internet rights and tech.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Privacy](https://github.com/brandonhimpfen/awesome-privacy)** – Curated list of tools and resources to protect your privacy.
+    | - **[Awesome VPN](https://github.com/brandonhimpfen/awesome-tor)** – VPN and Tor-related tools and information.
+    | - **[Awesome Open Governance](https://github.com/brandonhimpfen/awesome-open-governance)** – Platforms for transparency and civic engagement.
+    | - **[Awesome Digital Rights](https://github.com/brandonhimpfen/awesome-digital-rights)** – Projects and resources defending digital rights.
   }
 
   section "Contribute" {
@@ -45,17 +90,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
